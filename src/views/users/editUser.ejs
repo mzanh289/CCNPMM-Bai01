@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chỉnh sửa user</title>
+</head>
+
+<body>
+    <h1>Chỉnh sửa user</h1>
+    <p>
+        <a href="/home">Trang chủ</a> |
+        <a href="/get-crud">Danh sách user</a> |
+        <a href="/crud">Thêm user</a>
+    </p>
+
+    <form action="/put-crud" method="post">
+        <input type="hidden" name="id" value="<%= data.id %>">
+        <p>First Name: <input type="text" name="firstName" value="<%= data.firstName %>"></p>
+        <p>Last Name: <input type="text" name="lastName" value="<%= data.lastName %>"></p>
+        <p>Address: <input type="text" name="address" value="<%= data.address %>"></p>
+        <button type="submit">Lưu</button>
+    </form>
+</body>
+
+</html>

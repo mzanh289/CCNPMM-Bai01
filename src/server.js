@@ -1,5 +1,6 @@
 import express from "express"; //nap express
-import bodyParser from "body-parser"; //nap body-parser lay tham số từ client /user?id=7 import viewEngine from "./config/viewEngine"; //nap viewEngine
+import bodyParser from "body-parser"; //nap body-parser lay tham số từ client /user?id=7 
+import viewEngine from "./config/viewEngine"; //nap viewEngine
 import initWebRoutes from './route/web'; //nap file web từ Route
 import connectDB from './config/configdb';
 require('dotenv').config(); //gọi hàm config của dotenv để chạy lệnh process.env.PORT

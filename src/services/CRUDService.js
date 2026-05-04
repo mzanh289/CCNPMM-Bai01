@@ -115,10 +115,9 @@ let deleteUserById = (userId) => {
 };
 
 module.exports = {
-    hashUserPassword,
-    createNewUser,
-    getAllUser,
-    getUserInfoById,
-    updateUser,
-    deleteUserById
+    createNewUser: createNewUser,
+    getAllUser: getAllUser,
+    getUserInfoById: getUserInfoById,
+    updateUser: updateUser,
+    deleteUserById: deleteUserById
 };
