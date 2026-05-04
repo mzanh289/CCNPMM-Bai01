@@ -125,7 +125,7 @@ module.exports = {
     getCRUD: getCRUD,
     postCRUD: postCRUD,
     getFindAllCrud: getFindAllCrud,
-    getEditCRUD: getEditCRUDhãy tạo các giao diện còn thiếu cho tôi, điều chỉnh các giao diện hiện tại luôn,
+    getEditCRUD: getEditCRUD,
     putCRUD: putCRUD,
     deleteCRUD: deleteCRUD
 };
